@@ -123,7 +123,7 @@ class TelaEntregas extends StatelessWidget {
         endereco: cliente5.endereco,
       ),
        RotaUrbana(
-        idEntrega: 1007,
+        idEntrega: 1006,
         dataPrevista: DateTime(2026, 12, 01),
         cliente: cliente3,
         veiculo: caminhao1,
@@ -133,13 +133,23 @@ class TelaEntregas extends StatelessWidget {
         taxaFixa: 18.00,
       ),
       Retirada(
-        idEntrega: 1006,
+        idEntrega: 1007,
         dataPrevista: DateTime(2026, 11, 30),
         cliente: cliente1,
         codigoAutorizacao: 'RET-915',
         horarioPrevisto: DateTime(2026, 11, 30, 16, 30),
         horarioRetirada: DateTime(2026, 11, 30, 16, 15),
         status: 'Concluída',
+      ),
+      RotaUrbana(
+        idEntrega: 1008,
+        dataPrevista: DateTime(2026, 12, 01),
+        cliente: cliente4,
+        veiculo: caminhao1,
+        entregador: entregador1,
+        bairro: 'Centro',
+        endereco: cliente4.endereco,
+        taxaFixa: 15.00,
       ),
     ];
 
