@@ -122,6 +122,16 @@ class TelaEntregas extends StatelessWidget {
         distanciaKm: 18.0,
         endereco: cliente5.endereco,
       ),
+       RotaUrbana(
+        idEntrega: 1007,
+        dataPrevista: DateTime(2026, 12, 01),
+        cliente: cliente3,
+        veiculo: caminhao1,
+        entregador: entregador1,
+        bairro: 'Oswaldo de Castro da Silveira',
+        endereco: cliente1.endereco,
+        taxaFixa: 18.00,
+      ),
       Retirada(
         idEntrega: 1006,
         dataPrevista: DateTime(2026, 11, 30),
